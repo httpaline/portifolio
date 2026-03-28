@@ -1,0 +1,20 @@
+:root{
+  --backgroundColor: #0F1115;
+  --fontWhite: #E7E7E4;
+  --cyberPurple: #8a2be2;
+  --grayBorder: #272C34;
+  --gray: #818898;
+  --gridColor: #16171B;
+
+
+  --fontMono: 'JetBrains Mono', monospace;
+}
+
+body.light-theme{
+  --backgroundColor: #F5F5F4;
+  --fontWhite: #22262B;
+  --cyberPurple: #8a2be2;
+  --grayBorder: #d1d7e0;
+  --gray:  #4e5665;
+  --gridColor: #e4e8ef;
+}
